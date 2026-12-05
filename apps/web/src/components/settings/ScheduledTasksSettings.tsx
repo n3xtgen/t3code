@@ -42,6 +42,7 @@ import {
   MAX_WEBHOOK_FILTERS,
   MIN_SCHEDULED_TASK_INTERVAL_MS,
   ProviderInstanceId,
+  resolveEnvironmentMachineColor,
   resolveEnvironmentMachineKind,
   scheduledTaskThreadMode,
   trimAsciiWhitespace,
@@ -612,6 +613,7 @@ function ScheduledTaskEnvironmentList({
           <div key={environment.environmentId} className="divide-y divide-border/50">
             <EnvironmentRow
               kind={resolveEnvironmentMachineKind(environment.serverConfig)}
+              color={resolveEnvironmentMachineColor(environment.serverConfig)}
               label={primary}
               subtitle={
                 <ScheduledTaskEnvironmentSubtitle environment={environment} secondary={secondary} />

@@ -6,6 +6,7 @@ import {
   applyServerProviderDeltas,
   compactProviderModelCapabilities,
   expandProviderModelCapabilities,
+  resolveEnvironmentMachineColor,
   resolveEnvironmentMachineKind,
   ServerConfigProviderStatusDeltasPayload,
   ServerProvider,
@@ -94,6 +95,24 @@ describe("resolveEnvironmentMachineKind", () => {
     expect(
       resolveEnvironmentMachineKind({ environment: parsed, settings: decodeSettings({}) }),
     ).toBe("server");
+  });
+});
+
+describe("resolveEnvironmentMachineColor", () => {
+  const decodeSettings = Schema.decodeUnknownSync(ServerSettings);
+
+  it("returns the color the user picked for the machine icon", () => {
+    const settings = decodeSettings({ environmentIconColor: "#3b82f6" });
+
+    expect(resolveEnvironmentMachineColor({ settings })).toBe("#3b82f6");
+  });
+
+  it("falls back to no color when the stored value is not a hex color", () => {
+    expect(
+      resolveEnvironmentMachineColor({ settings: decodeSettings({ environmentIconColor: "red" }) }),
+    ).toBeNull();
+    expect(resolveEnvironmentMachineColor({ settings: decodeSettings({}) })).toBeNull();
+    expect(resolveEnvironmentMachineColor(null)).toBeNull();
   });
 });
 

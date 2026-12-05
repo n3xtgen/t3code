@@ -22583,5 +22583,15 @@
       }
     ]
   ],
-  "4ffc7bec32e0b867": ["Navigeringsposter: ", ["enabled"], " av ", ["total"], " på"]
+  "4ffc7bec32e0b867": ["Navigeringsposter: ", ["enabled"], " av ", ["total"], " på"],
+  "fdc11021c5b6394b": "Röd",
+  "c97d5420b0e8e85c": "Orange",
+  "cc35fd299c0eb064": "Gul",
+  "2643d950f242d2e4": "Grön",
+  "2386b77c61b87b05": "Blågrön",
+  "f78df56be9c317a2": "Blå",
+  "f8c701cd74cd893c": "Lila",
+  "70fa0f2b9aad63ad": "Rosa",
+  "c3121c521fbfd3be": "Standard",
+  "f6a9c76ee4ae05f4": "Ikonfärg"
 }

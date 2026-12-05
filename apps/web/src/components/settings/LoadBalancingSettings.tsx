@@ -1,4 +1,4 @@
-import { resolveEnvironmentMachineKind } from "@t3tools/contracts";
+import { resolveEnvironmentMachineColor, resolveEnvironmentMachineKind } from "@t3tools/contracts";
 import { msg, T, useGT, useMessages } from "gt-react";
 
 import {
@@ -95,6 +95,7 @@ export function LoadBalancingSettings({
         <EnvironmentRow
           key={environment.environmentId}
           kind={resolveEnvironmentMachineKind(environment.serverConfig)}
+          color={resolveEnvironmentMachineColor(environment.serverConfig)}
           label={environment.label}
           subtitle={<EnvironmentTransportLabel environment={environment} />}
         >

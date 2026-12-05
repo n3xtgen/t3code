@@ -312,6 +312,7 @@ function SidebarThreadTooltip({
   projectDisplayName,
   environmentLabel,
   environmentMachine,
+  environmentMachineColor,
   providerEntry,
   providerEntryByInstanceId,
   showInstanceBadge,
@@ -327,6 +328,7 @@ function SidebarThreadTooltip({
   projectDisplayName: string | null;
   environmentLabel: string | null;
   environmentMachine: EnvironmentMachineKind;
+  environmentMachineColor: string | undefined;
   providerEntry: SidebarProviderEntry | null;
   providerEntryByInstanceId: ReadonlyMap<string, SidebarProviderEntry>;
   showInstanceBadge: boolean;
@@ -379,7 +381,8 @@ function SidebarThreadTooltip({
           <div className="flex min-w-0 items-center gap-2">
             <EnvironmentMachineIcon
               kind={environmentMachine}
-              className="size-3 shrink-0 stroke-muted-foreground"
+              color={environmentMachineColor}
+              className="size-3 shrink-0 text-muted-foreground"
             />
             <div className="min-w-0 truncate text-foreground/75">{environmentLabel}</div>
           </div>
@@ -693,6 +696,8 @@ type SidebarThreadRowProps = {
   jumpLabel: string | null;
   environmentLabel: string | null;
   environmentMachine: EnvironmentMachineKind;
+  /** The user's color for the machine icon; unset draws it muted. */
+  environmentMachineColor?: string | undefined;
   project: EnvironmentProject | null;
   /** Projects whose icons the row tries, in order, when its own checkout has none. */
   projectIconFallbacks?: ReadonlyArray<EnvironmentProject> | undefined;
@@ -1016,6 +1021,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
       projectDisplayName={props.projectDisplayName}
       environmentLabel={props.environmentLabel}
       environmentMachine={props.environmentMachine}
+      environmentMachineColor={props.environmentMachineColor}
       providerEntry={providerEntry}
       providerEntryByInstanceId={props.providerEntryByInstanceId}
       showInstanceBadge={showInstanceBadge}
@@ -1422,6 +1428,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow(props: SidebarThr
     <EnvironmentMachineIcon
       aria-hidden
       kind={props.environmentMachine}
+      color={props.environmentMachineColor}
       className="size-3.5 shrink-0 text-icon-muted"
     />
   );
@@ -2187,6 +2194,7 @@ export const SidebarSearchResultRow = memo(function SidebarSearchResultRow(props
   projectDisplayName: string | null;
   environmentLabel: string | null;
   environmentMachine: EnvironmentMachineKind;
+  environmentMachineColor?: string | undefined;
   providerEntryByInstanceId: ReadonlyMap<string, SidebarProviderEntry>;
   isHighlighted: boolean;
   scrollIntoView: boolean;
@@ -2294,6 +2302,7 @@ export const SidebarSearchResultRow = memo(function SidebarSearchResultRow(props
             projectDisplayName={props.projectDisplayName}
             environmentLabel={props.environmentLabel}
             environmentMachine={props.environmentMachine}
+            environmentMachineColor={props.environmentMachineColor}
             providerEntry={providerEntry}
             providerEntryByInstanceId={props.providerEntryByInstanceId}
             showInstanceBadge={showInstanceBadge}

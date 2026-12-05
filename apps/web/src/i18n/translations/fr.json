@@ -22841,5 +22841,15 @@
       }
     ]
   ],
-  "4ffc7bec32e0b867": ["Éléments de navigation : ", ["enabled"], " sur ", ["total"], " activés"]
+  "4ffc7bec32e0b867": ["Éléments de navigation : ", ["enabled"], " sur ", ["total"], " activés"],
+  "fdc11021c5b6394b": "Rouge",
+  "c97d5420b0e8e85c": "Orange",
+  "cc35fd299c0eb064": "Jaune",
+  "2643d950f242d2e4": "Vert",
+  "2386b77c61b87b05": "Turquoise",
+  "f78df56be9c317a2": "Bleu",
+  "f8c701cd74cd893c": "Violet",
+  "70fa0f2b9aad63ad": "Rose",
+  "c3121c521fbfd3be": "Par défaut",
+  "f6a9c76ee4ae05f4": "Couleur de l’icône"
 }

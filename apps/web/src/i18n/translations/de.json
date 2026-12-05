@@ -22798,5 +22798,15 @@
       }
     ]
   ],
-  "4ffc7bec32e0b867": ["Navigationseinträge: ", ["enabled"], " von ", ["total"], " an"]
+  "4ffc7bec32e0b867": ["Navigationseinträge: ", ["enabled"], " von ", ["total"], " an"],
+  "fdc11021c5b6394b": "Rot",
+  "c97d5420b0e8e85c": "Orange",
+  "cc35fd299c0eb064": "Gelb",
+  "2643d950f242d2e4": "Grün",
+  "2386b77c61b87b05": "Türkis",
+  "f78df56be9c317a2": "Blau",
+  "f8c701cd74cd893c": "Lila",
+  "70fa0f2b9aad63ad": "Rosa",
+  "c3121c521fbfd3be": "Standard",
+  "f6a9c76ee4ae05f4": "Symbolfarbe"
 }
