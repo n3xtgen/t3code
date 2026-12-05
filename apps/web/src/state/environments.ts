@@ -134,6 +134,11 @@ export function useEnvironmentMachines() {
   return useAtomValue(environmentSummaries.machineByIdAtom);
 }
 
+/** Only machines whose icon the user colored have an entry. */
+export function useEnvironmentMachineColors() {
+  return useAtomValue(environmentSummaries.machineColorByIdAtom);
+}
+
 export function useConnectedEnvironmentIds() {
   return useAtomValue(environmentSummaries.connectedEnvironmentIdsAtom);
 }

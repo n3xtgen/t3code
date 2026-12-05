@@ -22438,5 +22438,15 @@
       }
     ]
   ],
-  "4ffc7bec32e0b867": ["Navigation entries: ", ["enabled"], " of ", ["total"], " on"]
+  "4ffc7bec32e0b867": ["Navigation entries: ", ["enabled"], " of ", ["total"], " on"],
+  "fdc11021c5b6394b": "Red",
+  "c97d5420b0e8e85c": "Orange",
+  "cc35fd299c0eb064": "Yellow",
+  "2643d950f242d2e4": "Green",
+  "2386b77c61b87b05": "Teal",
+  "f78df56be9c317a2": "Blue",
+  "f8c701cd74cd893c": "Purple",
+  "70fa0f2b9aad63ad": "Pink",
+  "c3121c521fbfd3be": "Default",
+  "f6a9c76ee4ae05f4": "Icon color"
 }

@@ -59,6 +59,21 @@ export const ENVIRONMENT_MACHINE_KIND_LABELS: Record<EnvironmentMachineKind, str
   "mac-studio": msg("Workstation"),
 };
 
+/** Hues that stay legible on both light and dark sidebars. */
+export const ENVIRONMENT_ICON_COLORS: ReadonlyArray<{
+  readonly value: string;
+  readonly label: string | Msg;
+}> = [
+  { value: "#ef4444", label: msg({ context: "color name" })`Red` },
+  { value: "#f97316", label: msg({ context: "color name" })`Orange` },
+  { value: "#eab308", label: msg({ context: "color name" })`Yellow` },
+  { value: "#22c55e", label: msg({ context: "color name" })`Green` },
+  { value: "#14b8a6", label: msg({ context: "color name" })`Teal` },
+  { value: "#3b82f6", label: msg({ context: "color name" })`Blue` },
+  { value: "#a855f7", label: msg({ context: "color name" })`Purple` },
+  { value: "#ec4899", label: msg({ context: "color name" })`Pink` },
+];
+
 export function environmentMachineIcon(
   kind: EnvironmentMachineKind,
 ): FunctionComponent<LucideProps> {
@@ -67,8 +82,15 @@ export function environmentMachineIcon(
 
 export function EnvironmentMachineIcon({
   kind,
+  color,
+  style,
   ...props
-}: LucideProps & { readonly kind: EnvironmentMachineKind }) {
+}: Omit<LucideProps, "color"> & {
+  readonly kind: EnvironmentMachineKind;
+  /** The user's color for this machine. Unset keeps the color the caller's classes give. */
+  readonly color?: string | null | undefined;
+}) {
   const Icon = ICON_BY_KIND[kind];
-  return <Icon {...props} />;
+  // Inline, so it outranks the caller's text color class.
+  return <Icon {...props} style={color ? { ...style, color } : style} />;
 }

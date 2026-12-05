@@ -22746,5 +22746,15 @@
       }
     ]
   ],
-  "4ffc7bec32e0b867": ["Itens de navegação: ", ["enabled"], " de ", ["total"], " ativados"]
+  "4ffc7bec32e0b867": ["Itens de navegação: ", ["enabled"], " de ", ["total"], " ativados"],
+  "fdc11021c5b6394b": "Vermelho",
+  "c97d5420b0e8e85c": "Laranja",
+  "cc35fd299c0eb064": "Amarelo",
+  "2643d950f242d2e4": "Verde",
+  "2386b77c61b87b05": "Verde-azulado",
+  "f78df56be9c317a2": "Azul",
+  "f8c701cd74cd893c": "Roxo",
+  "70fa0f2b9aad63ad": "Rosa",
+  "c3121c521fbfd3be": "Padrão",
+  "f6a9c76ee4ae05f4": "Cor do ícone"
 }

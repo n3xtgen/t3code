@@ -2,6 +2,7 @@ import * as Effect from "effect/Effect";
 import * as Schema from "effect/Schema";
 import { AcpRegistryUrlAuthAction } from "./acpRegistry.ts";
 import {
+  type EnvironmentIconColor,
   type EnvironmentMachineKind,
   ExecutionEnvironmentDescriptor,
   ServerSelfUpdateMethod,
@@ -977,6 +978,13 @@ export function resolveEnvironmentMachineKind(
   } | null,
 ): EnvironmentMachineKind {
   return config?.settings?.environmentIcon ?? config?.environment.platform.machine ?? "server";
+}
+
+/** The color the user gave this machine's icon, or null to draw it in the theme's own. */
+export function resolveEnvironmentMachineColor(
+  config: { readonly settings?: Pick<ServerSettings, "environmentIconColor"> } | null | undefined,
+): EnvironmentIconColor | null {
+  return config?.settings?.environmentIconColor ?? null;
 }
 
 const ServerUpsertKeybindingReplaceTarget = Schema.Struct({

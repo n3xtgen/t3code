@@ -76,6 +76,7 @@ export function EnvironmentTransportLabel(props: {
 
 export function EnvironmentRow({
   kind,
+  color,
   label,
   subtitle,
   below,
@@ -85,6 +86,7 @@ export function EnvironmentRow({
   children,
 }: {
   readonly kind: EnvironmentMachineKind;
+  readonly color?: string | null | undefined;
   readonly label: string;
   readonly subtitle: ReactNode;
   readonly below?: ReactNode;
@@ -104,6 +106,7 @@ export function EnvironmentRow({
       <EnvironmentMachineIcon
         aria-hidden
         kind={kind}
+        color={color}
         className={cn("size-4 text-muted-foreground", dimmed && "opacity-60")}
       />
       <div className={cn("min-w-0", dimmed && "opacity-60")}>

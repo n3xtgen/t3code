@@ -4,6 +4,7 @@ import type { PeerLinkHealth } from "@t3tools/client-runtime/state/peerLinks";
 import {
   AuthMcpClientAccess,
   type EnvironmentId,
+  resolveEnvironmentMachineColor,
   resolveEnvironmentMachineKind,
 } from "@t3tools/contracts";
 import * as DateTime from "effect/DateTime";
@@ -789,6 +790,7 @@ function NodeDetails({
         (environment ? (
           <EnvironmentRow
             kind={resolveEnvironmentMachineKind(environment.serverConfig)}
+            color={resolveEnvironmentMachineColor(environment.serverConfig)}
             label={environment.label}
             subtitle={
               <>

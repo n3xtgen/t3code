@@ -22,6 +22,7 @@ import {
   type DesktopServerExposureState,
   type DesktopWslState,
   EnvironmentId,
+  resolveEnvironmentMachineColor,
   resolveEnvironmentMachineKind,
 } from "@t3tools/contracts";
 import {
@@ -1297,6 +1298,7 @@ This forgets its pairing, credentials, and cached threads here. Switch it off in
                 kind={
                   accessServerConfig ? resolveEnvironmentMachineKind(accessServerConfig) : "desktop"
                 }
+                color={resolveEnvironmentMachineColor(accessServerConfig)}
                 className="size-4"
               />
             }
